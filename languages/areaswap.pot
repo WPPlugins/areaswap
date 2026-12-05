@@ -1,0 +1,574 @@
+# Copyright (C) 2026 guruburu
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: AreaSwap: Sidebars by Page, Category and Product 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/areaswap\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-30T01:13:05+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: areaswap\n"
+
+#. Plugin Name of the plugin
+#: areaswap.php
+msgid "AreaSwap: Sidebars by Page, Category and Product"
+msgstr ""
+
+#. Description of the plugin
+#: areaswap.php
+msgid "Show different widgets on different pages: make extra widget areas and choose where each one replaces the theme's own. Moves a WooSidebars setup over in one click."
+msgstr ""
+
+#. Author of the plugin
+#: areaswap.php
+msgid "guruburu"
+msgstr ""
+
+#. Author URI of the plugin
+#: areaswap.php
+msgid "https://profiles.wordpress.org/guruburu/"
+msgstr ""
+
+#: src/Admin/AreaEditor.php:43
+msgid "Widget area name"
+msgstr ""
+
+#: src/Admin/AreaEditor.php:53
+#: src/AreaType.php:58
+#: src/AreaType.php:59
+msgid "Widget area saved."
+msgstr ""
+
+#: src/Admin/AreaEditor.php:61
+msgid "Widget area draft saved."
+msgstr ""
+
+#: src/Admin/AreaEditor.php:70
+#: src/Admin/AreaList.php:41
+#: src/Admin/ImportPage.php:224
+msgid "Replaces"
+msgstr ""
+
+#: src/Admin/AreaEditor.php:71
+#: src/Admin/AreaList.php:42
+msgid "Shows on"
+msgstr ""
+
+#: src/Admin/AreaEditor.php:72
+#: src/Admin/AreaEditor.php:178
+#: src/Admin/AreaList.php:43
+msgid "Priority"
+msgstr ""
+
+#: src/Admin/AreaEditor.php:73
+#: src/Admin/AreaEditor.php:192
+msgid "Description"
+msgstr ""
+
+#: src/Admin/AreaEditor.php:88
+msgid "Your theme has no widget areas."
+msgstr ""
+
+#: src/Admin/AreaEditor.php:93
+msgid "Theme widget area"
+msgstr ""
+
+#: src/Admin/AreaEditor.php:95
+msgid "Choose a theme widget area"
+msgstr ""
+
+#. translators: %s: ID of a widget area the current theme does not have.
+#: src/Admin/AreaEditor.php:103
+#, php-format
+msgid "%s (not in the current theme)"
+msgstr ""
+
+#: src/Admin/AreaEditor.php:109
+msgid "On the pages you tick under Shows on, this area's widgets show instead of the theme area's widgets."
+msgstr ""
+
+#: src/Admin/AreaEditor.php:111
+msgid "This area does not replace any theme area yet, so it shows nowhere."
+msgstr ""
+
+#: src/Admin/AreaEditor.php:127
+#: src/Admin/AreaEditor.php:128
+msgid "Filter the list"
+msgstr ""
+
+#: src/Admin/AreaEditor.php:146
+#: src/Admin/AreaEditor.php:147
+msgid "Find a post, page or product"
+msgstr ""
+
+#: src/Admin/AreaEditor.php:181
+msgid "When two areas replace the same theme area on one page, the higher number wins. With equal numbers, the newest area wins."
+msgstr ""
+
+#: src/Admin/AreaEditor.php:194
+msgid "Shown under the area's name in Appearance > Widgets."
+msgstr ""
+
+#: src/Admin/AreaEditor.php:296
+msgid "Nothing found."
+msgstr ""
+
+#: src/Admin/AreaEditor.php:297
+msgid "Added to the list below. Save the area to keep it."
+msgstr ""
+
+#: src/Admin/AreaList.php:44
+#: src/Admin/ImportPage.php:226
+msgid "Widgets"
+msgstr ""
+
+#: src/Admin/AreaList.php:62
+#: src/Admin/ImportPage.php:242
+msgid "Not set"
+msgstr ""
+
+#: src/Admin/AreaList.php:72
+msgid "Nowhere yet"
+msgstr ""
+
+#. translators: 1: the first rules, comma separated, 2: how many more rules there are.
+#: src/Admin/AreaList.php:79
+#, php-format
+msgid "%1$s and %2$d more"
+msgstr ""
+
+#: src/Admin/AreaList.php:106
+msgid "No widget areas yet. Add one, or import your areas from WooSidebars."
+msgstr ""
+
+#: src/Admin/AreaList.php:135
+#: src/AreaType.php:41
+#: src/AreaType.php:47
+msgid "Widget Areas"
+msgstr ""
+
+#: src/Admin/AreaList.php:136
+#: src/Admin/ImportPage.php:322
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/Catalog.php:33
+msgid "Special pages"
+msgstr ""
+
+#: src/Admin/Catalog.php:36
+#: src/Admin/Catalog.php:224
+msgid "Front page"
+msgstr ""
+
+#: src/Admin/Catalog.php:37
+#: src/Admin/Catalog.php:226
+msgid "Posts page"
+msgstr ""
+
+#: src/Admin/Catalog.php:38
+#: src/Admin/Catalog.php:228
+msgid "Search results"
+msgstr ""
+
+#: src/Admin/Catalog.php:39
+#: src/Admin/Catalog.php:229
+msgid "404 page"
+msgstr ""
+
+#: src/Admin/Catalog.php:72
+msgid "Pages"
+msgstr ""
+
+#: src/Admin/Catalog.php:77
+msgid "Pages and their child pages"
+msgstr ""
+
+#: src/Admin/Catalog.php:93
+msgid "Specific entries"
+msgstr ""
+
+#: src/Admin/Catalog.php:100
+#: src/Admin/Catalog.php:230
+msgid "All archives"
+msgstr ""
+
+#: src/Admin/Catalog.php:101
+#: src/Admin/Catalog.php:231
+msgid "Author archives"
+msgstr ""
+
+#: src/Admin/Catalog.php:102
+#: src/Admin/Catalog.php:232
+msgid "Date archives"
+msgstr ""
+
+#. translators: %s: plural name of a content type, for example "Products".
+#: src/Admin/Catalog.php:109
+#: src/Admin/Catalog.php:280
+#: src/Admin/Catalog.php:303
+#, php-format
+msgid "All %s"
+msgstr ""
+
+#. translators: %s: plural name of a content type, for example "Products".
+#: src/Admin/Catalog.php:112
+#: src/Admin/Catalog.php:274
+#, php-format
+msgid "Archive: %s"
+msgstr ""
+
+#: src/Admin/Catalog.php:116
+msgid "Content types"
+msgstr ""
+
+#. translators: %s: plural name of a taxonomy, for example "Categories".
+#: src/Admin/Catalog.php:122
+#: src/Admin/Catalog.php:286
+#, php-format
+msgid "All archives: %s"
+msgstr ""
+
+#: src/Admin/Catalog.php:125
+msgid "Archives"
+msgstr ""
+
+#. translators: %s: page template name.
+#: src/Admin/Catalog.php:177
+#: src/Admin/Catalog.php:297
+#, php-format
+msgid "“%s” template"
+msgstr ""
+
+#: src/Admin/Catalog.php:181
+msgid "Page templates"
+msgstr ""
+
+#: src/Admin/Catalog.php:188
+msgid "WooCommerce"
+msgstr ""
+
+#: src/Admin/Catalog.php:208
+msgid "Other rules"
+msgstr ""
+
+#: src/Admin/Catalog.php:225
+msgid "Front page, when it is a page"
+msgstr ""
+
+#: src/Admin/Catalog.php:227
+msgid "Posts page, when it is not the front page"
+msgstr ""
+
+#: src/Admin/Catalog.php:233
+msgid "All single entries"
+msgstr ""
+
+#: src/Admin/Catalog.php:234
+msgid "All single entries except pages"
+msgstr ""
+
+#: src/Admin/Catalog.php:235
+msgid "Archives of other taxonomies"
+msgstr ""
+
+#: src/Admin/Catalog.php:245
+msgid "All products"
+msgstr ""
+
+#. translators: %d: ID of a deleted entry.
+#: src/Admin/Catalog.php:254
+#, php-format
+msgid "Deleted entry #%d"
+msgstr ""
+
+#. translators: 1: entry title, 2: content type, for example "Page".
+#: src/Admin/Catalog.php:258
+#, php-format
+msgid "“%1$s” (%2$s)"
+msgstr ""
+
+#. translators: %d: ID of a deleted page.
+#: src/Admin/Catalog.php:265
+#, php-format
+msgid "Deleted page #%d and its child pages"
+msgstr ""
+
+#. translators: %s: page title.
+#: src/Admin/Catalog.php:268
+#, php-format
+msgid "“%s” and its child pages"
+msgstr ""
+
+#. translators: %d: ID of a deleted category or tag.
+#: src/Admin/Catalog.php:320
+#, php-format
+msgid "Deleted category or tag #%d"
+msgstr ""
+
+#. translators: %s: category or tag name.
+#: src/Admin/Catalog.php:326
+#, php-format
+msgid "“%s” archive"
+msgstr ""
+
+#. translators: %s: category name.
+#: src/Admin/Catalog.php:332
+#, php-format
+msgid "Posts in “%s”"
+msgstr ""
+
+#. translators: %s: tag name.
+#: src/Admin/Catalog.php:335
+#, php-format
+msgid "Posts tagged “%s”"
+msgstr ""
+
+#. translators: %s: product category name.
+#: src/Admin/Catalog.php:338
+#, php-format
+msgid "Products in “%s”"
+msgstr ""
+
+#. translators: %s: product tag name.
+#: src/Admin/Catalog.php:341
+#, php-format
+msgid "Products tagged “%s”"
+msgstr ""
+
+#. translators: %s: term name.
+#: src/Admin/Catalog.php:344
+#, php-format
+msgid "Entries in “%s”"
+msgstr ""
+
+#: src/Admin/Catalog.php:354
+msgid "Shop page"
+msgstr ""
+
+#: src/Admin/Catalog.php:355
+msgid "Product category pages"
+msgstr ""
+
+#: src/Admin/Catalog.php:356
+msgid "Product tag pages"
+msgstr ""
+
+#: src/Admin/Catalog.php:357
+msgid "Cart page"
+msgstr ""
+
+#: src/Admin/Catalog.php:358
+msgid "Checkout page"
+msgstr ""
+
+#: src/Admin/Catalog.php:359
+msgid "Account pages"
+msgstr ""
+
+#: src/Admin/Catalog.php:392
+#: src/Admin/ImportPage.php:234
+msgid "(no title)"
+msgstr ""
+
+#. translators: %d: how many items the list shows.
+#: src/Admin/Catalog.php:466
+#, php-format
+msgid "Showing the first %d. To find another, search under Specific entries."
+msgstr ""
+
+#: src/Admin/ImportPage.php:62
+#: src/Admin/ImportPage.php:195
+msgid "Import from WooSidebars"
+msgstr ""
+
+#: src/Admin/ImportPage.php:63
+msgid "Import Widget Areas"
+msgstr ""
+
+#: src/Admin/ImportPage.php:102
+msgid "WooSidebars widget areas"
+msgstr ""
+
+#: src/Admin/ImportPage.php:103
+msgid "Move your WooSidebars widget areas and their rules to AreaSwap."
+msgstr ""
+
+#: src/Admin/ImportPage.php:115
+#: src/Admin/ImportPage.php:138
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#: src/Admin/ImportPage.php:119
+msgid "An import is already running. Reload this page in a minute."
+msgstr ""
+
+#. translators: %d: number of widget areas.
+#: src/Admin/ImportPage.php:126
+#, php-format
+msgid "Widget areas imported: %d. Your widgets stay where they are. You can deactivate WooSidebars now."
+msgstr ""
+
+#. translators: %d: number of widget areas.
+#: src/Admin/ImportPage.php:144
+#, php-format
+msgid "Import undone. Widget areas removed: %d."
+msgstr ""
+
+#: src/Admin/ImportPage.php:200
+msgid "No WooSidebars widget areas found on this site."
+msgstr ""
+
+#: src/Admin/ImportPage.php:202
+msgid "This list comes from a scan of your WooSidebars widget areas. The scan changes nothing."
+msgstr ""
+
+#. translators: 1: number of widget areas, 2: number of widgets.
+#: src/Admin/ImportPage.php:208
+#, php-format
+msgid "Widget areas found: %1$d. Widgets in them: %2$d."
+msgstr ""
+
+#: src/Admin/ImportPage.php:217
+msgid "WooSidebars is still active, so it keeps showing these areas for now. Deactivate it when you are ready."
+msgstr ""
+
+#: src/Admin/ImportPage.php:223
+msgid "Widget area"
+msgstr ""
+
+#: src/Admin/ImportPage.php:225
+msgid "Rules"
+msgstr ""
+
+#: src/Admin/ImportPage.php:227
+msgid "Status"
+msgstr ""
+
+#: src/Admin/ImportPage.php:236
+msgid "Not published in WooSidebars, so it shows nowhere."
+msgstr ""
+
+#: src/Admin/ImportPage.php:247
+msgid "It replaces a widget area the current theme does not have, so it will not show with this theme."
+msgstr ""
+
+#. translators: %s: rules exactly as WooSidebars saved them.
+#: src/Admin/ImportPage.php:258
+#, php-format
+msgid "These rules cannot be read and are left out: %s."
+msgstr ""
+
+#. translators: %s: page names, for example "Cart page, Checkout page".
+#: src/Admin/ImportPage.php:267
+#, php-format
+msgid "WooSidebars never applied these rules, so this area will now also show on: %s."
+msgstr ""
+
+#: src/Admin/ImportPage.php:278
+msgid "Already imported"
+msgstr ""
+
+#: src/Admin/ImportPage.php:280
+msgid "Ready, but empty"
+msgstr ""
+
+#: src/Admin/ImportPage.php:282
+msgid "Ready"
+msgstr ""
+
+#: src/Admin/ImportPage.php:295
+msgid "WooSidebars' own data is never changed or deleted."
+msgstr ""
+
+#. translators: %d: number of widget areas.
+#: src/Admin/ImportPage.php:298
+#, php-format
+msgid "Import widget areas (%d)"
+msgstr ""
+
+#. translators: %d: number of widget areas.
+#: src/Admin/ImportPage.php:307
+#, php-format
+msgid "Remove the widget areas made by the import (%d)? WooSidebars' data is not touched."
+msgstr ""
+
+#: src/Admin/ImportPage.php:311
+msgid "WooSidebars is not active, so the widgets in these areas move to Inactive Widgets."
+msgstr ""
+
+#: src/Admin/ImportPage.php:317
+msgid "Undo the import"
+msgstr ""
+
+#: src/Admin/ImportPage.php:329
+msgid "When the plugin is deleted, also delete its widget areas and settings"
+msgstr ""
+
+#: src/Admin/ImportPage.php:332
+msgid "The widgets in those areas then move to Inactive Widgets. Widget areas still used by WooSidebars keep their widgets."
+msgstr ""
+
+#: src/Admin/ImportPage.php:333
+msgid "Save settings"
+msgstr ""
+
+#: src/Admin/ImportPage.php:336
+msgid "Go to Widget Areas"
+msgstr ""
+
+#: src/Admin/Notices.php:46
+msgid "Your theme is a block theme and has no widget areas, so AreaSwap has nothing to replace. It works with classic themes."
+msgstr ""
+
+#. translators: %d: number of widget areas.
+#: src/Admin/Notices.php:72
+#, php-format
+msgid "AreaSwap found widget areas from WooSidebars (%d)."
+msgstr ""
+
+#: src/Admin/Notices.php:77
+msgid "Import them"
+msgstr ""
+
+#: src/Admin/Notices.php:78
+msgid "Hide this notice"
+msgstr ""
+
+#: src/AreaType.php:41
+msgid "Widget Areas (AreaSwap)"
+msgstr ""
+
+#: src/AreaType.php:48
+msgid "Widget Area"
+msgstr ""
+
+#: src/AreaType.php:49
+#: src/AreaType.php:50
+msgid "Add New Widget Area"
+msgstr ""
+
+#: src/AreaType.php:51
+msgid "Edit Widget Area"
+msgstr ""
+
+#: src/AreaType.php:52
+msgid "New Widget Area"
+msgstr ""
+
+#: src/AreaType.php:53
+msgid "Search Widget Areas"
+msgstr ""
+
+#: src/AreaType.php:54
+msgid "No widget areas yet. Add your first one."
+msgstr ""
+
+#: src/AreaType.php:55
+msgid "No widget areas in the Trash."
+msgstr ""

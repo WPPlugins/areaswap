@@ -1,0 +1,58 @@
+/* AreaSwap admin: native wp-admin look, only spacing and scroll limits. */
+.areaswap-groups {
+	display: grid;
+	gap: 8px;
+}
+
+.areaswap-group {
+	border: 1px solid #c3c4c7;
+	border-radius: 2px;
+	background: #fff;
+}
+
+.areaswap-group > summary {
+	cursor: pointer;
+	padding: 8px 12px;
+	font-weight: 600;
+}
+
+.areaswap-group > summary:focus-visible {
+	outline: 2px solid #2271b1;
+	outline-offset: -2px;
+}
+
+.areaswap-count {
+	font-weight: 400;
+	color: #50575e;
+}
+
+.areaswap-items {
+	max-height: 260px;
+	overflow-y: auto;
+	margin: 0;
+	padding: 4px 12px 10px;
+}
+
+.areaswap-items li {
+	margin: 0 0 4px;
+}
+
+.areaswap-entry-search {
+	padding: 0 12px;
+}
+
+.areaswap-entry-results ul {
+	margin: 6px 0 0;
+}
+
+.areaswap-scan {
+	margin: 12px 0 16px;
+}
+
+.areaswap-action {
+	margin: 0 0 12px;
+}
+
+.areaswap-note {
+	padding: 0 12px;
+}
